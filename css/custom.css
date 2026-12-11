@@ -185,6 +185,12 @@ body::-webkit-scrollbar-thumb {
 	color: var(--navy-color);
 }
 
+.arlo_tm_modalbox .description_wrap {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
 .accordion .accordion_content{
 	border: solid 1px var(--navy-color);
 	background: var(--white-color);
